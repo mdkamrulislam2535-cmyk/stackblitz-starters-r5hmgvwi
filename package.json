@@ -1,0 +1,16 @@
+{
+  "name": "wingo-ai-master",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "latest",
+    "axios": "latest",
+    "cors": "latest",
+    "ws": "latest",
+    "@tensorflow/tfjs-node": "latest"
+  }
+}
